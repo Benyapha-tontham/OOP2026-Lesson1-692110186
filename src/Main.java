@@ -6,7 +6,7 @@ public class Main {
         b.title = "Java Basics";
         b.author = "Suda";
         b.year = 2024;
-        b.printInfo();
+        //b.printInfo();
 
         // Java Basics by Suda (2024)
         //  1. Create the book with a constructor: Java Basics by Suda, 2024, isbn 978-0001

@@ -9,10 +9,10 @@ public class Book {
     boolean available=true;
     // TODO 2: void printInfo()      prints exactly: Java Basics by Suda (2024)
     void printInfo(){
-        System.out.println(title + " by "+author+"("+year+")");
+        System.out.println( title + " by "+ author + " (" + year + ")" );
     }
     // TODO 3: boolean isAvailable() returns available
-    boolean isAvailable(boolean available){
+    boolean isAvailable(){
         return available;
     };
     // TODO 4: void borrow()         sets available to false

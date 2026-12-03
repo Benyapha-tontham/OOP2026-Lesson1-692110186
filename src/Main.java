@@ -24,7 +24,7 @@ public class Main {
         shop.addProduct(p2);
         shop.addProduct(p3);
         //  3. Print the book's printInfo(), then P001's printInfo(), then the shop's printSummary()
-        book.printInfo();
+        b.printInfo();
         p1.printInfo();
         shop.printSummary();
     }

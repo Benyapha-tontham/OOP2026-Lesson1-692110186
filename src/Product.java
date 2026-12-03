@@ -44,8 +44,8 @@ public class Product {
         this(code, name, price, 0, "General");
     }
     // TODO 8: Product()
-    //         this("P000", "Unnamed", 0.0)
+    //         this("P000 ", "Unnamed", 0.0)
     Product() {
-        this("P000", "Unnamed", 0.0);
+        this("P000 ", "Unnamed", 0.0);
     }
 }
